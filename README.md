@@ -35,15 +35,15 @@ Clone this repository and install the required dependencies:
 ```bash
 # Clone the repository
 git clone https://github.com/iu-asl/halo_vrp.git
-cd [halo_vrp]
+cd halo_vrp
 
 # Create a virtual environment
 ## Either:
-conda create -n venv python=3.8.20
-conda activate venv
+conda create -n haloenv python=3.8.20
+conda activate haloenv
 ## OR:
-python3 -m venv venv
-source venv/bin/activate
+python3.8 -m venv haloenv
+source haloenv/bin/activate
 
 # Install dependencies
 pip install -r requirements.txt
